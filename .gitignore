@@ -1,0 +1,16 @@
+# Ignore nested app artifacts
+Blogify-API/node_modules/
+Blogify-API/.env
+Blogify-API/.env.*
+Blogify-API/package-lock.json
+Blogify-API/.DS_Store
+Blogify-API/npm-debug.log*
+Blogify-API/yarn-debug.log*
+
+# Ignore editor folders
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
